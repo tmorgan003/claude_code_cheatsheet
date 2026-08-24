@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — General controls</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html" class="active">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="general">
+      <div class="section-head"><span class="section-num">02</span><h2>General controls</h2></div>
+      <p class="section-sub">The shortcuts you reach for in nearly every session.</p>
+
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-dot" style="background:#ff5f57"></span>
+          <span class="term-dot" style="background:#febc2e"></span>
+          <span class="term-dot" style="background:#28c840"></span>
+          <span class="title">keyboard — general</span>
+        </div>
+        <div class="term-body">
+          <table class="keytable">
+            <tr><th>Key</th><th>Action</th></tr>
+            <tr><td><span class="kbd">Ctrl+C</span></td><td>Interrupt a running turn. Press once on an empty prompt to clear it, twice to exit</td></tr>
+            <tr><td><span class="kbd">Ctrl+D</span></td><td>Exit the session (press twice within 800ms to confirm)</td></tr>
+            <tr><td><span class="kbd">Ctrl+L</span></td><td>Redraw the screen when the display looks garbled</td></tr>
+            <tr><td><span class="kbd">Ctrl+O</span></td><td>Toggle the transcript viewer for full tool-call detail</td></tr>
+            <tr><td><span class="kbd">Ctrl+R</span></td><td>Reverse-search your prompt history</td></tr>
+            <tr><td><span class="kbd">Ctrl+B</span></td><td>Move a running command to the background (press twice in tmux)</td></tr>
+            <tr><td><span class="kbd">Ctrl+T</span></td><td>Toggle Claude's task checklist</td></tr>
+            <tr><td><span class="kbd">Ctrl+S</span></td><td>Stash the current prompt draft, press again to restore it</td></tr>
+            <tr><td><span class="kbd">Ctrl+Z</span></td><td>Suspend Claude Code to your shell (Unix). Run <code>fg</code> to resume</td></tr>
+            <tr><td><span class="kbd">Ctrl+X Ctrl+K</span></td><td>Stop every background subagent running in this session (press twice within 3 seconds)</td></tr>
+            <tr><td><span class="kbd">Ctrl+V</span> <span class="tag mac">MAC: CMD+V</span> <span class="tag win">WIN/WSL: ALT+V</span></td><td>Paste an image from the clipboard</td></tr>
+            <tr><td><span class="kbd">Ctrl+G</span></td><td>Open the current prompt in your default text editor</td></tr>
+            <tr><td><span class="kbd">Tab</span></td><td>Accept an autocomplete suggestion, or open a comment field on a permission prompt</td></tr>
+            <tr><td><span class="kbd">Esc</span></td><td>Interrupt the response, or close an open dialog</td></tr>
+            <tr><td><span class="kbd">Esc</span> <span class="kbd">Esc</span></td><td>Clear the prompt draft, or open the rewind menu on an empty prompt</td></tr>
+            <tr><td><span class="kbd">Shift+Tab</span></td><td>Cycle permission modes</td></tr>
+            <tr><td><span class="kbd">Up</span> / <span class="kbd">Down</span></td><td>Move the cursor, or step through command history</td></tr>
+            <tr><td><span class="kbd">Left</span> / <span class="kbd">Right</span></td><td>Cycle through dialog tabs in permission prompts and menus</td></tr>
+            <tr><td><span class="kbd">Option+P</span> <span class="tag win">WIN/LINUX: ALT+P</span></td><td>Switch models without clearing your prompt</td></tr>
+            <tr><td><span class="kbd">Option+T</span> <span class="tag win">WIN/LINUX: ALT+T</span></td><td>Toggle extended thinking</td></tr>
+            <tr><td><span class="kbd">Option+O</span> <span class="tag win">WIN/LINUX: ALT+O</span></td><td>Toggle fast mode</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="callout"><b>macOS note.</b> Option-key shortcuts need Option set as Meta in your terminal's settings. Without that, use the on-screen menu instead.</div>
+    </section>
+
+    <div class="pagenav"><a href="modes.html"><span class="dir">&larr; Previous</span>Permission modes</a><a href="editing.html" style="text-align:right"><span class="dir">Next &rarr;</span>Text editing</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

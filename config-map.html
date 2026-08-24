@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Where config lives</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html" class="active">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="config-map">
+      <div class="section-head"><span class="section-num">17</span><h2>Where config lives</h2></div>
+      <p class="section-sub">Two <code>.claude</code> directories matter: one in your project, shared with your team, and one in your home folder, personal to you.</p>
+
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-dot" style="background:#ff5f57"></span>
+          <span class="term-dot" style="background:#febc2e"></span>
+          <span class="term-dot" style="background:#28c840"></span>
+          <span class="title">~/.claude and ./.claude</span>
+        </div>
+        <div class="term-body">
+          <table class="keytable">
+            <tr><th>Path</th><th>Holds</th></tr>
+            <tr><td>CLAUDE.md</td><td>Project conventions Claude reads at the start of every session. Commit it to git</td></tr>
+            <tr><td>.claude/settings.json</td><td>Project permission rules, hooks, and env values, shared with your team</td></tr>
+            <tr><td>.claude/settings.local.json</td><td>Your personal overrides for this project. Keep out of git</td></tr>
+            <tr><td>.claude/agents/</td><td>Subagent definitions scoped to this project</td></tr>
+            <tr><td>.claude/rules/</td><td>Path-scoped instruction files, an alternative to one long CLAUDE.md</td></tr>
+            <tr><td>.claude/skills/</td><td>Custom skills, your own reusable prompts and commands</td></tr>
+            <tr><td>.mcp.json</td><td>MCP servers available to everyone who opens this project</td></tr>
+            <tr><td>~/.claude/settings.json</td><td>Your personal defaults, applied across every project you open</td></tr>
+            <tr><td>~/.claude/CLAUDE.md</td><td>Personal instructions loaded into every session, on any project</td></tr>
+            <tr><td>~/.claude.json</td><td>User-scope MCP servers and application state</td></tr>
+            <tr><td>~/.claude/.credentials.json</td><td>Stored login credentials on Linux and Windows. macOS uses Keychain instead</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="callout"><b>Precedence.</b> Managed settings from your organization win first, then CLI flags, then <code>.claude/settings.local.json</code>, then <code>.claude/settings.json</code>, then your personal <code>~/.claude/settings.json</code>.</div>
+    </section>
+
+    <div class="pagenav"><a href="recipes.html"><span class="dir">&larr; Previous</span>Prompt recipes</a><a href="perm-syntax.html" style="text-align:right"><span class="dir">Next &rarr;</span>Permission rules</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

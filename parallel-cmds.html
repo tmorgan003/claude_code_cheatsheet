@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Parallel work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html" class="active">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="parallel-cmds">
+      <div class="section-head"><span class="section-num">09</span><h2>Parallel work</h2></div>
+      <p class="section-sub">Run more than one thread of work at a time.</p>
+      <div class="term">
+        <div class="term-body cmdlist">
+          <div class="cmdrow"><div class="cmd">/tasks</div><div class="desc">Lists background shells and subagents running in this session</div></div>
+          <div class="cmdrow"><div class="cmd">/background <span class="arg">[prompt]</span></div><div class="desc">Detaches the session to run in the background and frees your terminal. <span class="alias">/bg</span></div></div>
+          <div class="cmdrow"><div class="cmd">/batch <span class="arg">&lt;instruction&gt;</span></div><div class="desc">Splits a large change into units and runs each in its own worktree. <span class="tag skill">skill</span></div></div>
+          <div class="cmdrow"><div class="cmd">/fork <span class="arg">[prompt]</span></div><div class="desc">Copies the conversation into a new background session</div></div>
+          <div class="cmdrow"><div class="cmd">/branch <span class="arg">[name]</span></div><div class="desc">Branches the conversation at this point to try a different direction</div></div>
+          <div class="cmdrow"><div class="cmd">/subtask <span class="arg">&lt;task&gt;</span></div><div class="desc">Hands a side task to a subagent that reports its result back into this conversation</div></div>
+          <div class="cmdrow"><div class="cmd">/loop <span class="arg">[interval] [prompt]</span></div><div class="desc">Runs a prompt repeatedly while the session stays open. <span class="alias">/proactive</span> <span class="tag skill">skill</span></div></div>
+          <div class="cmdrow"><div class="cmd">/schedule <span class="arg">[description]</span></div><div class="desc">Creates or manages cloud-executed routines on a trigger. <span class="alias">/routines</span></div></div>
+          <div class="cmdrow"><div class="cmd">/deep-research <span class="arg">&lt;question&gt;</span></div><div class="desc">Fans out web searches and synthesizes a cited report. <span class="tag flow">workflow</span></div></div>
+          <div class="cmdrow"><div class="cmd">/workflows</div><div class="desc">Watches, pauses, resumes, or saves dynamic workflow runs</div></div>
+          <div class="cmdrow"><div class="cmd">/list-agents</div><div class="desc">Lists subagents, teammates, and other sessions Claude can message. <span class="alias">/peers</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="work-cmds.html"><span class="dir">&larr; Previous</span>During a task</a><a href="ship-cmds.html" style="text-align:right"><span class="dir">Next &rarr;</span>Before you ship</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

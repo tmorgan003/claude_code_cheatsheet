@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Between sessions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html" class="active">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="session-cmds">
+      <div class="section-head"><span class="section-num">11</span><h2>Between sessions</h2></div>
+      <p class="section-sub">Start clean, pick up earlier work, or move a session to another device.</p>
+      <div class="term">
+        <div class="term-body cmdlist">
+          <div class="cmdrow"><div class="cmd">/clear <span class="arg">[name]</span></div><div class="desc">Starts a fresh conversation, keeping project memory. <span class="alias">/new</span> <span class="alias">/reset</span></div></div>
+          <div class="cmdrow"><div class="cmd">/resume <span class="arg">[session]</span></div><div class="desc">Reopens a past conversation by ID, name, or picker. <span class="alias">/continue</span></div></div>
+          <div class="cmdrow"><div class="cmd">/rewind</div><div class="desc">Rolls code and conversation back to a checkpoint. <span class="alias">/undo</span> <span class="alias">/checkpoint</span></div></div>
+          <div class="cmdrow"><div class="cmd">/rename <span class="arg">[name]</span></div><div class="desc">Renames the session and shows the new name on the prompt bar</div></div>
+          <div class="cmdrow"><div class="cmd">/teleport</div><div class="desc">Pulls a Claude Code on the web session into this terminal</div></div>
+          <div class="cmdrow"><div class="cmd">/web-setup</div><div class="desc">Connects a GitHub repository so you can start sessions from the browser</div></div>
+          <div class="cmdrow"><div class="cmd">/remote-control</div><div class="desc">Lets you continue this session from your phone or claude.ai. <span class="alias">/rc</span></div></div>
+          <div class="cmdrow"><div class="cmd">/remote-env</div><div class="desc">Chooses the default environment for cloud agent sessions</div></div>
+          <div class="cmdrow"><div class="cmd">/desktop</div><div class="desc">Continues the current session in the Claude Code Desktop app. <span class="alias">/app</span></div></div>
+          <div class="cmdrow"><div class="cmd">/mobile</div><div class="desc">Shows a QR code to install the Claude mobile app. <span class="alias">/ios</span> <span class="alias">/android</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="ship-cmds.html"><span class="dir">&larr; Previous</span>Before you ship</a><a href="utility-cmds.html" style="text-align:right"><span class="dir">Next &rarr;</span>Utility &amp; account</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

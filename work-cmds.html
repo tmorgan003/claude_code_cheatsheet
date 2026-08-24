@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — During a task</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html" class="active">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="work-cmds">
+      <div class="section-head"><span class="section-num">08</span><h2>During a task</h2></div>
+      <p class="section-sub">Steer the model, manage context, and ask side questions without derailing the thread.</p>
+      <div class="term">
+        <div class="term-body cmdlist">
+          <div class="cmdrow"><div class="cmd">/plan <span class="arg">[description]</span></div><div class="desc">Switches into plan mode before a large change</div></div>
+          <div class="cmdrow"><div class="cmd">/model <span class="arg">[model]</span></div><div class="desc">Switches models and saves the choice as your default</div></div>
+          <div class="cmdrow"><div class="cmd">/effort <span class="arg">[level|auto|status]</span></div><div class="desc">Sets reasoning effort from <b>low</b> to <b>xhigh</b>, or <b>max</b></div></div>
+          <div class="cmdrow"><div class="cmd">/fast <span class="arg">[on|off]</span></div><div class="desc">Toggles fast mode for quicker, cheaper responses on the same model</div></div>
+          <div class="cmdrow"><div class="cmd">/context <span class="arg">[all]</span></div><div class="desc">Shows a colored grid of what is filling your context window</div></div>
+          <div class="cmdrow"><div class="cmd">/compact <span class="arg">[instructions]</span></div><div class="desc">Summarizes the conversation so far to free up space</div></div>
+          <div class="cmdrow"><div class="cmd">/autocompact <span class="arg">[auto|tokens]</span></div><div class="desc">Sets how full the context window gets before auto-compaction kicks in</div></div>
+          <div class="cmdrow"><div class="cmd">/btw <span class="arg">[question]</span></div><div class="desc">Asks a side question that never enters the conversation history</div></div>
+          <div class="cmdrow"><div class="cmd">/goal <span class="arg">[condition|clear]</span></div><div class="desc">Keeps Claude working across turns until a stated condition is met</div></div>
+          <div class="cmdrow"><div class="cmd">/debug <span class="arg">[description]</span></div><div class="desc">Enables debug logging and helps troubleshoot the current session. <span class="tag skill">skill</span></div></div>
+          <div class="cmdrow"><div class="cmd">/dataviz <span class="arg">[request]</span></div><div class="desc">Applies design rules for charts, graphs, and dashboards. <span class="tag skill">skill</span></div></div>
+          <div class="cmdrow"><div class="cmd">/statusline</div><div class="desc">Generates a status line script from a plain-language description</div></div>
+          <div class="cmdrow"><div class="cmd">/theme</div><div class="desc">Opens the color theme picker</div></div>
+          <div class="cmdrow"><div class="cmd">/tui</div><div class="desc">Reports, and lets you switch, which renderer the session is using: classic or fullscreen</div></div>
+          <div class="cmdrow"><div class="cmd">/voice <span class="arg">[tap]</span></div><div class="desc">Configures voice dictation, including tap-to-toggle recording</div></div>
+          <div class="cmdrow"><div class="cmd">/status</div><div class="desc">Prints the current model, effort level, and context usage in one line</div></div>
+          <div class="cmdrow"><div class="cmd">/focus</div><div class="desc">Toggles a condensed view showing only your prompt, a tool summary, and the reply</div></div>
+          <div class="cmdrow"><div class="cmd">/config <span class="arg">key=value</span></div><div class="desc">Sets a setting directly, for example <code>/config model=sonnet</code>. <span class="alias">/settings</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="setup-cmds.html"><span class="dir">&larr; Previous</span>Project setup</a><a href="parallel-cmds.html" style="text-align:right"><span class="dir">Next &rarr;</span>Parallel work</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

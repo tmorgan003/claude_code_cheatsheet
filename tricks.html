@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Power-user tricks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html" class="active">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="tricks">
+      <div class="section-head"><span class="section-num">23</span><h2>Power-user tricks</h2></div>
+      <p class="section-sub">Patterns experienced users lean on daily.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h4>Background a slow command</h4>
+          <p>Press <span class="kbd">Ctrl+B</span> while a command runs to send it to the background and keep working. Claude reads the output when it finishes.</p>
+        </div>
+        <div class="card">
+          <h4>Queue messages mid-turn</h4>
+          <p>Type a message and press <span class="kbd">Enter</span> while Claude works. Claude Code queues it and delivers it the moment the current turn ends.</p>
+        </div>
+        <div class="card">
+          <h4>Ask without derailing</h4>
+          <p>Use <span class="kbd">/btw</span> for a question about the session that should not enter the conversation history Claude reasons over.</p>
+        </div>
+        <div class="card">
+          <h4>Rewind, don't restart</h4>
+          <p>Double-tap <span class="kbd">Esc</span> on an empty prompt to open the rewind menu and restore code or conversation to an earlier point.</p>
+        </div>
+        <div class="card">
+          <h4>Pipe Claude into scripts</h4>
+          <p><code>tail -f app.log | claude -p "flag anything unusual"</code> turns Claude Code into a Unix-style filter for logs, tickets, or build output.</p>
+        </div>
+        <div class="card">
+          <h4>Run true parallel sessions</h4>
+          <p><code>claude -w feature-auth</code> opens an isolated git worktree so two sessions never step on each other's file changes.</p>
+        </div>
+        <div class="card">
+          <h4>Shell mode without the ask</h4>
+          <p>Prefix a line with <span class="kbd">!</span> to run it directly. Claude sees the output and responds, with no permission prompt involved.</p>
+        </div>
+        <div class="card">
+          <h4>Write your CLAUDE.md early</h4>
+          <p>Run <span class="kbd">/init</span> in a new repository first. Every later session in that folder starts already knowing your conventions.</p>
+        </div>
+        <div class="card">
+          <h4>Set a goal, walk away</h4>
+          <p><span class="kbd">/goal</span> keeps Claude working turn after turn until a condition you state is met, useful for long migrations.</p>
+        </div>
+        <div class="card">
+          <h4>Fan out with /batch</h4>
+          <p>For a change that spans dozens of files, <span class="kbd">/batch</span> plans the split, then runs each unit in its own worktree and opens a PR.</p>
+        </div>
+        <div class="card">
+          <h4>Full wildcard permission rules</h4>
+          <p><code>Bash(bun run *)</code> or <code>Edit(/docs/**)</code> pre-approve a whole class of actions instead of clicking through each one.</p>
+        </div>
+        <div class="card">
+          <h4>Message another live session</h4>
+          <p>Type <span class="kbd">@</span> and a session name to hand work to another Claude Code session running on this machine.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="troubleshoot.html"><span class="dir">&larr; Previous</span>Quick fixes</a><span></span></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

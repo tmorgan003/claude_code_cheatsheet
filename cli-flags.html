@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Flags</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html" class="active">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="cli-flags">
+      <div class="section-head"><span class="section-num">15</span><h2>Flags</h2></div>
+      <p class="section-sub">Attach these to <code>claude</code> to change behavior for a single run.</p>
+      <div class="term">
+        <div class="term-body">
+          <div class="flagrow"><div class="flag">--model &lt;name&gt;</div><div class="desc">Sets the model for this session, by alias or full name</div></div>
+          <div class="flagrow"><div class="flag">--permission-mode &lt;mode&gt;</div><div class="desc">Starts the session in a specific permission mode</div></div>
+          <div class="flagrow"><div class="flag">--dangerously-skip-permissions</div><div class="desc">Skips every permission prompt for the session</div></div>
+          <div class="flagrow"><div class="flag">--allow-dangerously-skip-permissions</div><div class="desc">Adds bypass mode to the Shift+Tab cycle without starting in it</div></div>
+          <div class="flagrow"><div class="flag">--add-dir &lt;path&gt;</div><div class="desc">Grants Claude access to an extra working directory</div></div>
+          <div class="flagrow"><div class="flag">--print, -p</div><div class="desc">Prints one response and exits, no interactive mode</div></div>
+          <div class="flagrow"><div class="flag">--continue, -c</div><div class="desc">Loads the most recent conversation in this directory</div></div>
+          <div class="flagrow"><div class="flag">--resume, -r &lt;id&gt;</div><div class="desc">Resumes a specific session by ID or name</div></div>
+          <div class="flagrow"><div class="flag">--fork-session</div><div class="desc">Creates a new session ID instead of reusing the original on resume</div></div>
+          <div class="flagrow"><div class="flag">--worktree, -w &lt;name&gt;</div><div class="desc">Starts Claude in an isolated git worktree</div></div>
+          <div class="flagrow"><div class="flag">--tmux</div><div class="desc">Creates a tmux session for the worktree, requires <code>--worktree</code></div></div>
+          <div class="flagrow"><div class="flag">--bg, --background</div><div class="desc">Starts the session as a background agent and returns right away</div></div>
+          <div class="flagrow"><div class="flag">--exec</div><div class="desc">Runs a shell command as a background job instead of a Claude session</div></div>
+          <div class="flagrow"><div class="flag">--tools &lt;list&gt;</div><div class="desc">Restricts which built-in tools Claude can use</div></div>
+          <div class="flagrow"><div class="flag">--allowedTools &lt;list&gt;</div><div class="desc">Names the tools that run without a permission prompt</div></div>
+          <div class="flagrow"><div class="flag">--disallowedTools &lt;list&gt;</div><div class="desc">Names deny rules, from a scoped pattern to a whole tool</div></div>
+          <div class="flagrow"><div class="flag">--disable-slash-commands</div><div class="desc">Disables all skills and commands for this session</div></div>
+          <div class="flagrow"><div class="flag">--max-turns &lt;n&gt;</div><div class="desc">Caps the number of agentic turns in print mode</div></div>
+          <div class="flagrow"><div class="flag">--max-budget-usd &lt;n&gt;</div><div class="desc">Caps API spend before the run stops, print mode only</div></div>
+          <div class="flagrow"><div class="flag">--fallback-model &lt;list&gt;</div><div class="desc">Falls back to another model when the primary is overloaded</div></div>
+          <div class="flagrow"><div class="flag">--effort &lt;level&gt;</div><div class="desc">Sets reasoning effort for the session: low through max, or ultracode</div></div>
+          <div class="flagrow"><div class="flag">--append-system-prompt &lt;text&gt;</div><div class="desc">Adds custom instructions on top of the default system prompt</div></div>
+          <div class="flagrow"><div class="flag">--append-system-prompt-file &lt;path&gt;</div><div class="desc">Loads that addition from a file instead of an inline string</div></div>
+          <div class="flagrow"><div class="flag">--system-prompt &lt;text&gt;</div><div class="desc">Replaces the entire default system prompt</div></div>
+          <div class="flagrow"><div class="flag">--system-prompt-file &lt;path&gt;</div><div class="desc">Replaces the system prompt with file contents</div></div>
+          <div class="flagrow"><div class="flag">--output-format &lt;fmt&gt;</div><div class="desc">Sets print-mode output to <b>text</b>, <b>json</b>, or <b>stream-json</b></div></div>
+          <div class="flagrow"><div class="flag">--input-format &lt;fmt&gt;</div><div class="desc">Sets print-mode input to <b>text</b> or <b>stream-json</b></div></div>
+          <div class="flagrow"><div class="flag">--json-schema &lt;schema&gt;</div><div class="desc">Validates the finished response against a JSON Schema, print mode only</div></div>
+          <div class="flagrow"><div class="flag">--verbose</div><div class="desc">Shows full turn-by-turn output</div></div>
+          <div class="flagrow"><div class="flag">--debug</div><div class="desc">Enables debug mode, with optional category filtering</div></div>
+          <div class="flagrow"><div class="flag">--session-id &lt;uuid&gt;</div><div class="desc">Sets a specific session ID for the conversation</div></div>
+          <div class="flagrow"><div class="flag">--name, -n &lt;name&gt;</div><div class="desc">Sets a display name for the session, shown in <code>/resume</code></div></div>
+          <div class="flagrow"><div class="flag">--settings &lt;path|json&gt;</div><div class="desc">Overrides settings.json values for this session only</div></div>
+          <div class="flagrow"><div class="flag">--setting-sources &lt;list&gt;</div><div class="desc">Chooses which of user, project, or local settings load</div></div>
+          <div class="flagrow"><div class="flag">--mcp-config &lt;path&gt;</div><div class="desc">Loads MCP servers from a JSON file or inline string</div></div>
+          <div class="flagrow"><div class="flag">--strict-mcp-config</div><div class="desc">Uses only the MCP servers passed with <code>--mcp-config</code></div></div>
+          <div class="flagrow"><div class="flag">--plugin-dir &lt;path&gt;</div><div class="desc">Loads a plugin from a directory or zip archive for this session</div></div>
+          <div class="flagrow"><div class="flag">--agent &lt;name&gt;</div><div class="desc">Specifies which agent runs the session, overrides the agent setting</div></div>
+          <div class="flagrow"><div class="flag">--agents &lt;json&gt;</div><div class="desc">Defines custom subagents inline as JSON</div></div>
+          <div class="flagrow"><div class="flag">--bare</div><div class="desc">Skips auto-discovery of hooks, skills, and plugins so scripted calls start faster</div></div>
+          <div class="flagrow"><div class="flag">--safe-mode</div><div class="desc">Starts with every customization disabled, for troubleshooting a broken setup</div></div>
+          <div class="flagrow"><div class="flag">--chrome / --no-chrome</div><div class="desc">Enables or disables Chrome browser integration for this session</div></div>
+          <div class="flagrow"><div class="flag">--ide</div><div class="desc">Connects to your IDE on startup, when exactly one is available</div></div>
+          <div class="flagrow"><div class="flag">--version, -v</div><div class="desc">Outputs the version number</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="cli-commands.html"><span class="dir">&larr; Previous</span>Launch commands</a><a href="recipes.html" style="text-align:right"><span class="dir">Next &rarr;</span>Prompt recipes</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

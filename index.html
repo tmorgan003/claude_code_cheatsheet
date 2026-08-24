@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Quickstart commands</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html" class="active">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <div class="hero-eyebrow">claude --help</div>
+      <h1>Every shortcut and<br><span>cheat code</span> in Claude Code</h1>
+      <p>A single-page reference for the terminal shortcuts, slash commands, CLI flags, and workflow tricks that make Claude Code faster to drive. Bookmark this page or print it for your desk.</p>
+      <div class="hero-meta">
+        <span><b>Scope:</b> interactive mode, CLI, vim mode</span>
+        <span><b>Format:</b> quick reference</span>
+        <span><b>Source:</b> official Claude Code docs</span>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="n">70+</span><span class="l">slash commands</span></div>
+        <div class="stat"><span class="n">18</span><span class="l">launch commands</span></div>
+        <div class="stat"><span class="n">35+</span><span class="l">CLI flags</span></div>
+        <div class="stat"><span class="n">30+</span><span class="l">keyboard shortcuts</span></div>
+        <div class="stat"><span class="n">25+</span><span class="l">hooks, vars &amp; config keys</span></div>
+      </div>
+    </div>
+
+    <section id="new-commands">
+      <div class="section-head"><span class="section-num">NEW</span><h2>Recently added</h2></div>
+      <p class="section-sub">Populated automatically by <code>refresh.ps1</code> when it finds something in the docs that isn't in this cheat sheet yet.</p>
+      <div class="term">
+        <div class="term-body cmdlist" id="new-commands-list"></div>
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <div class="section-head"><span class="section-num">00</span><h2>Quickstart commands</h2></div>
+      <p class="section-sub">Install, launch, and start a first session in a handful of lines.</p>
+
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-dot" style="background:#ff5f57"></span>
+          <span class="term-dot" style="background:#febc2e"></span>
+          <span class="term-dot" style="background:#28c840"></span>
+          <span class="title">terminal</span>
+        </div>
+        <div class="term-body">
+          <table class="keytable">
+            <tr><td class="cmd">claude</td><td>Start an interactive session in the current folder</td></tr>
+            <tr><td class="cmd">claude "explain this project"</td><td>Start a session with an opening prompt</td></tr>
+            <tr><td class="cmd">claude -p "explain this function"</td><td>Ask one question and exit, no session left open</td></tr>
+            <tr><td class="cmd">cat logs.txt | claude -p "explain"</td><td>Pipe file or command output straight into a prompt</td></tr>
+            <tr><td class="cmd">claude -c</td><td>Continue the most recent conversation in this folder</td></tr>
+            <tr><td class="cmd">claude -c -p "check for type errors"</td><td>Continue the most recent conversation, no session left open</td></tr>
+            <tr><td class="cmd">claude -r "auth-refactor" "Finish this PR"</td><td>Resume a named session and hand it a new prompt</td></tr>
+            <tr><td class="cmd">claude update</td><td>Update Claude Code to the newest version</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><span></span><a href="modes.html" style="text-align:right"><span class="dir">Next &rarr;</span>Permission modes</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Utility &amp; account</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html" class="active">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="utility-cmds">
+      <div class="section-head"><span class="section-num">12</span><h2>Utility &amp; account</h2></div>
+      <p class="section-sub">Everyday commands worth knowing by name.</p>
+      <div class="term">
+        <div class="term-body cmdlist">
+          <div class="cmdrow"><div class="cmd">/usage</div><div class="desc">Shows your current plan usage and remaining limits. <span class="alias">/cost</span></div></div>
+          <div class="cmdrow"><div class="cmd">/export <span class="arg">[filename]</span></div><div class="desc">Exports the conversation as plain text</div></div>
+          <div class="cmdrow"><div class="cmd">/copy <span class="arg">[N]</span></div><div class="desc">Copies the last response, or the Nth-latest, to your clipboard</div></div>
+          <div class="cmdrow"><div class="cmd">/hooks</div><div class="desc">Views hook configurations for tool events</div></div>
+          <div class="cmdrow"><div class="cmd">/keybindings</div><div class="desc">Opens your keyboard shortcuts file for editing</div></div>
+          <div class="cmdrow"><div class="cmd">/color <span class="arg">[color]</span></div><div class="desc">Sets the prompt bar color for the current session</div></div>
+          <div class="cmdrow"><div class="cmd">/recap</div><div class="desc">Generates a one-line summary of the current session on demand</div></div>
+          <div class="cmdrow"><div class="cmd">/release-notes</div><div class="desc">Shows the changelog in an interactive version picker</div></div>
+          <div class="cmdrow"><div class="cmd">/insights</div><div class="desc">Builds an HTML report on your recent sessions, projects, and habits</div></div>
+          <div class="cmdrow"><div class="cmd">/plugin <span class="arg">[subcommand]</span></div><div class="desc">Manages installed plugins: list, install, enable, disable</div></div>
+          <div class="cmdrow"><div class="cmd">/login</div><div class="desc">Signs in to your Anthropic account</div></div>
+          <div class="cmdrow"><div class="cmd">/logout</div><div class="desc">Signs out of your Anthropic account</div></div>
+          <div class="cmdrow"><div class="cmd">/feedback <span class="arg">[report]</span></div><div class="desc">Sends product feedback about Claude Code, with a consent step</div></div>
+          <div class="cmdrow"><div class="cmd">/bug <span class="arg">[report]</span></div><div class="desc">Reports a bug or shares your conversation. <span class="alias">/share</span></div></div>
+          <div class="cmdrow"><div class="cmd">/powerup</div><div class="desc">Discovers Claude Code features through quick interactive lessons</div></div>
+          <div class="cmdrow"><div class="cmd">/upgrade</div><div class="desc">Opens the plan upgrade flow. Not shown on Enterprise plans</div></div>
+          <div class="cmdrow"><div class="cmd">/help</div><div class="desc">Shows help and the full command list</div></div>
+          <div class="cmdrow"><div class="cmd">/exit</div><div class="desc">Exits the CLI. Detaches from an attached background session instead of stopping it. <span class="alias">/quit</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="session-cmds.html"><span class="dir">&larr; Previous</span>Between sessions</a><a href="misc-cmds.html" style="text-align:right"><span class="dir">Next &rarr;</span>Extras</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,1086 @@
+{
+  "last_checked": null,
+  "source": "code.claude.com/docs",
+  "known_items": [
+    {
+      "type": "command",
+      "name": "claude",
+      "page": "index.html",
+      "section": "quickstart"
+    },
+    {
+      "type": "command",
+      "name": "claude \"explain this project\"",
+      "page": "index.html",
+      "section": "quickstart"
+    },
+    {
+      "type": "command",
+      "name": "claude -p \"explain this function\"",
+      "page": "index.html",
+      "section": "quickstart"
+    },
+    {
+      "type": "command",
+      "name": "cat logs.txt | claude -p \"explain\"",
+      "page": "index.html",
+      "section": "quickstart"
+    },
+    {
+      "type": "command",
+      "name": "claude -c",
+      "page": "index.html",
+      "section": "quickstart"
+    },
+    {
+      "type": "command",
+      "name": "claude -c -p \"check for type errors\"",
+      "page": "index.html",
+      "section": "quickstart"
+    },
+    {
+      "type": "command",
+      "name": "claude -r \"auth-refactor\" \"Finish this PR\"",
+      "page": "index.html",
+      "section": "quickstart"
+    },
+    {
+      "type": "command",
+      "name": "claude update",
+      "page": "index.html",
+      "section": "quickstart"
+    },
+    {
+      "type": "command",
+      "name": "/init",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/memory",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/mcp [reconnect | enable | disable]",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/permissions",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/agents",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/add-dir <path>",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/cd <path>",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/ide",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/sandbox",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/advisor [model|off]",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/import [codex|gemini]",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/fewer-permission-prompts",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/install-github-app",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/install-slack-app",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/auto-mode-setup",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/doctor",
+      "page": "setup-cmds.html",
+      "section": "setup-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/plan [description]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/model [model]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/effort [level|auto|status]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/fast [on|off]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/context [all]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/compact [instructions]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/autocompact [auto|tokens]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/btw [question]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/goal [condition|clear]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/debug [description]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/dataviz [request]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/statusline",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/theme",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/tui",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/voice [tap]",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/status",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/focus",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/config key=value",
+      "page": "work-cmds.html",
+      "section": "work-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/tasks",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/background [prompt]",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/batch <instruction>",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/fork [prompt]",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/branch [name]",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/subtask <task>",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/loop [interval] [prompt]",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/schedule [description]",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/deep-research <question>",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/workflows",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/list-agents",
+      "page": "parallel-cmds.html",
+      "section": "parallel-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/diff",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/code-review [level]",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/code-review ultra",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/ultrareview [pr#|branch]",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/simplify [path]",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/security-review",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/run",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/verify",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/run-skill-generator",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/autofix-pr [prompt]",
+      "page": "ship-cmds.html",
+      "section": "ship-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/clear [name]",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/resume [session]",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/rewind",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/rename [name]",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/teleport",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/web-setup",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/remote-control",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/remote-env",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/desktop",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/mobile",
+      "page": "session-cmds.html",
+      "section": "session-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/usage",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/export [filename]",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/copy [N]",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/hooks",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/keybindings",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/color [color]",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/recap",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/release-notes",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/insights",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/plugin [subcommand]",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/login",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/logout",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/feedback [report]",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/bug [report]",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/powerup",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/upgrade",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/help",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "/exit",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds"
+    },
+    {
+      "type": "command",
+      "name": "claude agents",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude attach <id>",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude stop <id>",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude respawn <id>",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude rm <id>",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude logs <id>",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude doctor",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude install [version]",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude auth login",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude auth logout",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude auth status",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude mcp login <name>",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude mcp logout <name>",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude setup-token",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude import [codex|gemini]",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude ultrareview [target]",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude project purge [path]",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "command",
+      "name": "claude daemon status",
+      "page": "cli-commands.html",
+      "section": "cli-commands"
+    },
+    {
+      "type": "flag",
+      "name": "--model <name>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--permission-mode <mode>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--dangerously-skip-permissions",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--allow-dangerously-skip-permissions",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--add-dir <path>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--print, -p",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--continue, -c",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--resume, -r <id>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--fork-session",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--worktree, -w <name>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--tmux",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--bg, --background",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--exec",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--tools <list>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--allowedTools <list>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--disallowedTools <list>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--disable-slash-commands",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--max-turns <n>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--max-budget-usd <n>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--fallback-model <list>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--effort <level>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--append-system-prompt <text>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--append-system-prompt-file <path>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--system-prompt <text>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--system-prompt-file <path>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--output-format <fmt>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--input-format <fmt>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--json-schema <schema>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--verbose",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--debug",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--session-id <uuid>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--name, -n <name>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--settings <path|json>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--setting-sources <list>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--mcp-config <path>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--strict-mcp-config",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--plugin-dir <path>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--agent <name>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--agents <json>",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--bare",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--safe-mode",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--chrome / --no-chrome",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--ide",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "flag",
+      "name": "--version, -v",
+      "page": "cli-flags.html",
+      "section": "cli-flags"
+    },
+    {
+      "type": "command",
+      "name": "claude mcp add <name> <url>",
+      "page": "mcp.html",
+      "section": "mcp"
+    },
+    {
+      "type": "command",
+      "name": "claude mcp add <name> -- <command>",
+      "page": "mcp.html",
+      "section": "mcp"
+    },
+    {
+      "type": "command",
+      "name": "claude mcp add --scope project",
+      "page": "mcp.html",
+      "section": "mcp"
+    },
+    {
+      "type": "command",
+      "name": "claude mcp add --scope user",
+      "page": "mcp.html",
+      "section": "mcp"
+    },
+    {
+      "type": "command",
+      "name": "/mcp",
+      "page": "mcp.html",
+      "section": "mcp"
+    },
+    {
+      "type": "entry",
+      "name": "/claude-api [migrate|upgrade]",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "/design-sync [hint]",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "/scroll-speed",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "/privacy-settings",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "/passes",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "/radio",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "/reload-plugins [--force]",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "/reload-skills",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "/artifacts",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "/heapdump",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds"
+    },
+    {
+      "type": "entry",
+      "name": "SessionStart",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "UserPromptSubmit",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "PreToolUse",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "PostToolUse",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "PermissionRequest",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "Stop",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "PreCompact / PostCompact",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "SubagentStart / SubagentStop",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "Notification",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "FileChanged",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "SessionEnd",
+      "page": "hooks.html",
+      "section": "hooks"
+    },
+    {
+      "type": "entry",
+      "name": "WorktreeCreate / WorktreeRemove",
+      "page": "hooks.html",
+      "section": "hooks"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Project setup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html" class="active">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="setup-cmds">
+      <div class="section-head"><span class="section-num">07</span><h2>Project setup</h2></div>
+      <p class="section-sub">Run these once, in your first session in a repository.</p>
+      <div class="term">
+        <div class="term-body cmdlist">
+          <div class="cmdrow"><div class="cmd">/init</div><div class="desc">Generates a starter <b>CLAUDE.md</b> from your codebase</div></div>
+          <div class="cmdrow"><div class="cmd">/memory</div><div class="desc">Opens <b>CLAUDE.md</b> for editing and manages auto memory entries</div></div>
+          <div class="cmdrow"><div class="cmd">/mcp <span class="arg">[reconnect | enable | disable]</span></div><div class="desc">Connects and manages MCP servers for this project</div></div>
+          <div class="cmdrow"><div class="cmd">/permissions</div><div class="desc">Sets your allow, ask, and deny rules for tools. <span class="alias">/allowed-tools</span></div></div>
+          <div class="cmdrow"><div class="cmd">/agents</div><div class="desc">Points you to creating or editing subagents in <code>.claude/agents/</code></div></div>
+          <div class="cmdrow"><div class="cmd">/add-dir <span class="arg">&lt;path&gt;</span></div><div class="desc">Adds a working directory for file access during this session</div></div>
+          <div class="cmdrow"><div class="cmd">/cd <span class="arg">&lt;path&gt;</span></div><div class="desc">Moves the whole session to a new working directory, prompt cache intact</div></div>
+          <div class="cmdrow"><div class="cmd">/ide</div><div class="desc">Manages IDE integrations and shows connection status</div></div>
+          <div class="cmdrow"><div class="cmd">/sandbox</div><div class="desc">Toggles sandbox mode for filesystem and network isolation</div></div>
+          <div class="cmdrow"><div class="cmd">/advisor <span class="arg">[model|off]</span></div><div class="desc">Turns on a second model that offers guidance at key moments in a task</div></div>
+          <div class="cmdrow"><div class="cmd">/import <span class="arg">[codex|gemini]</span></div><div class="desc">Carries configuration over from another coding agent on your machine</div></div>
+          <div class="cmdrow"><div class="cmd">/fewer-permission-prompts</div><div class="desc">Scans your transcripts and proposes a read-only tool allowlist. <span class="tag skill">skill</span></div></div>
+          <div class="cmdrow"><div class="cmd">/install-github-app</div><div class="desc">Installs the Claude GitHub App for a repository, with optional Actions setup</div></div>
+          <div class="cmdrow"><div class="cmd">/install-slack-app</div><div class="desc">Installs the Claude Slack app through a browser OAuth flow</div></div>
+          <div class="cmdrow"><div class="cmd">/auto-mode-setup</div><div class="desc">Drafts auto-mode trust rules from your project and recent sessions, then saves them</div></div>
+          <div class="cmdrow"><div class="cmd">/doctor</div><div class="desc">Runs a setup checkup and offers to fix what it finds. <span class="alias">/checkup</span> <span class="tag skill">skill</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="vim.html"><span class="dir">&larr; Previous</span>Vim mode</a><a href="work-cmds.html" style="text-align:right"><span class="dir">Next &rarr;</span>During a task</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

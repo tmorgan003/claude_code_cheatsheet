@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Hook events</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html" class="active">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="hooks">
+      <div class="section-head"><span class="section-num">20</span><h2>Hook events</h2></div>
+      <p class="section-sub">Configure under <code>hooks</code> in <code>settings.json</code> to run a script automatically at a point in the session lifecycle.</p>
+
+      <div class="grid cols-3">
+        <div class="card"><h4>SessionStart</h4><p>Fires once when a session begins. Good for loading environment context.</p></div>
+        <div class="card"><h4>UserPromptSubmit</h4><p>Fires when you send a message, before Claude sees it. Can add context or block it.</p></div>
+        <div class="card"><h4>PreToolUse</h4><p>Fires before a tool call runs. Can approve, deny, or modify the call.</p></div>
+        <div class="card"><h4>PostToolUse</h4><p>Fires after a tool call finishes. Common for auto-formatting edited files.</p></div>
+        <div class="card"><h4>PermissionRequest</h4><p>Fires when Claude Code is about to show a permission prompt.</p></div>
+        <div class="card"><h4>Stop</h4><p>Fires when Claude finishes responding. Can require another pass before ending.</p></div>
+        <div class="card"><h4>PreCompact / PostCompact</h4><p>Fire around context compaction, useful for re-injecting anything that must survive it.</p></div>
+        <div class="card"><h4>SubagentStart / SubagentStop</h4><p>Fire when a subagent begins or finishes its work.</p></div>
+        <div class="card"><h4>Notification</h4><p>Fires when Claude Code needs your attention, good for a sound or desktop alert.</p></div>
+        <div class="card"><h4>FileChanged</h4><p>Fires when a watched file changes outside the session.</p></div>
+        <div class="card"><h4>SessionEnd</h4><p>Fires once when the session closes, for cleanup or logging.</p></div>
+        <div class="card"><h4>WorktreeCreate / WorktreeRemove</h4><p>Fire when a git worktree is created or torn down.</p></div>
+      </div>
+      <div class="callout"><b>Try it.</b> Run <span class="kbd">/hooks</span> to see what is already configured, or ask Claude to set one up: "add a hook that runs the formatter after every file edit."</div>
+    </section>
+
+    <div class="pagenav"><a href="env-vars.html"><span class="dir">&larr; Previous</span>Environment variables</a><a href="mcp.html" style="text-align:right"><span class="dir">Next &rarr;</span>MCP setup</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Launch commands</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html" class="active">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="cli-commands">
+      <div class="section-head"><span class="section-num">14</span><h2>Launch commands</h2></div>
+      <p class="section-sub">Run from your regular shell, outside a Claude Code session.</p>
+      <div class="term">
+        <div class="term-body cmdlist">
+          <div class="cmdrow"><div class="cmd">claude agents</div><div class="desc">Opens agent view to monitor and dispatch background sessions</div></div>
+          <div class="cmdrow"><div class="cmd">claude attach &lt;id&gt;</div><div class="desc">Attaches to a background session in this terminal</div></div>
+          <div class="cmdrow"><div class="cmd">claude stop &lt;id&gt;</div><div class="desc">Stops a background session. Alias <code>claude kill</code></div></div>
+          <div class="cmdrow"><div class="cmd">claude respawn &lt;id&gt;</div><div class="desc">Restarts a background session, with its conversation intact</div></div>
+          <div class="cmdrow"><div class="cmd">claude rm &lt;id&gt;</div><div class="desc">Removes a background session from the list, transcript stays on disk</div></div>
+          <div class="cmdrow"><div class="cmd">claude logs &lt;id&gt;</div><div class="desc">Prints recent output from a background session</div></div>
+          <div class="cmdrow"><div class="cmd">claude doctor</div><div class="desc">Prints installation and settings diagnostics, no session started</div></div>
+          <div class="cmdrow"><div class="cmd">claude update</div><div class="desc">Updates Claude Code to the latest version</div></div>
+          <div class="cmdrow"><div class="cmd">claude install <span class="arg">[version]</span></div><div class="desc">Installs or reinstalls the native binary, accepts <b>stable</b> or <b>latest</b></div></div>
+          <div class="cmdrow"><div class="cmd">claude auth login</div><div class="desc">Signs in, with <code>--sso</code> or <code>--console</code> for alternate flows</div></div>
+          <div class="cmdrow"><div class="cmd">claude auth logout</div><div class="desc">Signs out from your Anthropic account</div></div>
+          <div class="cmdrow"><div class="cmd">claude auth status</div><div class="desc">Prints authentication status. Add <code>--text</code> for a readable form</div></div>
+          <div class="cmdrow"><div class="cmd">claude mcp login &lt;name&gt;</div><div class="desc">Runs an MCP server's OAuth flow from the shell</div></div>
+          <div class="cmdrow"><div class="cmd">claude mcp logout &lt;name&gt;</div><div class="desc">Clears stored OAuth credentials for an MCP server</div></div>
+          <div class="cmdrow"><div class="cmd">claude setup-token</div><div class="desc">Generates a long-lived OAuth token for CI and scripts</div></div>
+          <div class="cmdrow"><div class="cmd">claude import <span class="arg">[codex|gemini]</span></div><div class="desc">Runs <code>/import</code> from outside a session, with <code>--dry-run</code> to preview</div></div>
+          <div class="cmdrow"><div class="cmd">claude ultrareview <span class="arg">[target]</span></div><div class="desc">Runs a deep review non-interactively and exits 0 on success</div></div>
+          <div class="cmdrow"><div class="cmd">claude project purge <span class="arg">[path]</span></div><div class="desc">Deletes all local state for a project: transcripts, logs, history</div></div>
+          <div class="cmdrow"><div class="cmd">claude daemon status</div><div class="desc">Prints the background-session supervisor's state for diagnostics</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="misc-cmds.html"><span class="dir">&larr; Previous</span>Extras</a><a href="cli-flags.html" style="text-align:right"><span class="dir">Next &rarr;</span>Flags</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

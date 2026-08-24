@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Prompt recipes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html" class="active">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="recipes">
+      <div class="section-head"><span class="section-num">16</span><h2>Prompt recipes</h2></div>
+      <p class="section-sub">Patterns for the everyday tasks: exploring code, fixing bugs, writing tests, shipping a PR.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h4>Explore a new codebase</h4>
+          <p>Ask for a high-level map first: main entry points, the folder layout, and how a request flows through the system, before asking Claude to change anything.</p>
+        </div>
+        <div class="card">
+          <h4>Find relevant code</h4>
+          <p>Name the behavior, not the file: "where does the app validate a login form" finds code faster than guessing a filename.</p>
+        </div>
+        <div class="card">
+          <h4>Fix a bug efficiently</h4>
+          <p>Paste the full error message and stack trace, then ask Claude to find the root cause before writing a fix, not just patch the symptom.</p>
+        </div>
+        <div class="card">
+          <h4>Refactor with a safety net</h4>
+          <p>Ask for the existing tests to run first, then request the refactor, then ask Claude to run the same tests again to confirm nothing broke.</p>
+        </div>
+        <div class="card">
+          <h4>Work with tests</h4>
+          <p>Ask Claude to write a failing test for the bug first, then fix the code until it passes. Catches regressions the fix would otherwise reintroduce.</p>
+        </div>
+        <div class="card">
+          <h4>Create a pull request</h4>
+          <p>Ask Claude to open the PR directly once a change is ready. It writes the summary from the diff and commit history, not from a description you retype.</p>
+        </div>
+        <div class="card">
+          <h4>Handle documentation</h4>
+          <p>Point at the changed files and ask Claude to update the docs that reference them, rather than writing new docs from a blank page.</p>
+        </div>
+        <div class="card">
+          <h4>Work with images</h4>
+          <p>Paste a screenshot of a bug or a design mock with <span class="kbd">Ctrl+V</span>, then describe what should change. Claude reads the image directly.</p>
+        </div>
+        <div class="card">
+          <h4>Reference files precisely</h4>
+          <p>Use <span class="kbd">@</span> to attach an exact file or folder instead of describing its location in prose. Cuts down on Claude reading the wrong file.</p>
+        </div>
+        <div class="card">
+          <h4>Run Claude on a schedule</h4>
+          <p><span class="kbd">/schedule</span> or <span class="kbd">/loop</span> turns a recurring chore, like a daily dependency check, into something that runs unattended.</p>
+        </div>
+      </div>
+      <div class="callout"><b>Ask what it can do.</b> "What can you help me with in this project" is a real prompt. Claude answers from its available tools and the docs it can see, not a canned list.</div>
+    </section>
+
+    <div class="pagenav"><a href="cli-flags.html"><span class="dir">&larr; Previous</span>Flags</a><a href="config-map.html" style="text-align:right"><span class="dir">Next &rarr;</span>Where config lives</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

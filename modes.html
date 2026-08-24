@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Permission modes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html" class="active">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="modes">
+      <div class="section-head"><span class="section-num">01</span><h2>Permission modes</h2></div>
+      <p class="section-sub">Press <span class="kbd">Shift+Tab</span> to cycle modes mid-session. Each mode trades speed for oversight.</p>
+
+      <div class="grid cols-3">
+        <div class="card">
+          <h4>Default (Manual)</h4>
+          <p>Claude asks before every file edit, command, or tool call. The safest starting point for a new project.</p>
+        </div>
+        <div class="card">
+          <h4>acceptEdits</h4>
+          <p>File edits run without a prompt. Commands with side effects still ask first.</p>
+        </div>
+        <div class="card">
+          <h4>plan</h4>
+          <p>Claude reads and researches only. Nothing changes until you approve a plan.</p>
+        </div>
+        <div class="card">
+          <h4>auto</h4>
+          <p>A classifier approves low-risk actions on its own and still asks about anything destructive.</p>
+        </div>
+        <div class="card">
+          <h4>dontAsk</h4>
+          <p>Runs only the tools you pre-approved. Anything outside that list stops the session.</p>
+        </div>
+        <div class="card">
+          <h4>bypassPermissions</h4>
+          <p>Skips prompts entirely. Reserve this for sandboxed or disposable environments.</p>
+        </div>
+      </div>
+      <div class="callout"><b>Tip.</b> Start a session in a specific mode with <code>claude --permission-mode plan</code>, or force bypass with <code>claude --dangerously-skip-permissions</code>.</div>
+    </section>
+
+    <div class="pagenav"><a href="index.html"><span class="dir">&larr; Previous</span>Quickstart commands</a><a href="general.html" style="text-align:right"><span class="dir">Next &rarr;</span>General controls</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

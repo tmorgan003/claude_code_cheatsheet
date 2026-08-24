@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Environment variables</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html" class="active">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="env-vars">
+      <div class="section-head"><span class="section-num">19</span><h2>Environment variables</h2></div>
+      <p class="section-sub">Set these in your shell, or under <code>env</code> in <code>settings.json</code> so they apply no matter how <code>claude</code> was launched.</p>
+
+      <div class="term">
+        <div class="term-body">
+          <table class="keytable">
+            <tr><th>Variable</th><th>Purpose</th></tr>
+            <tr><td>ANTHROPIC_API_KEY</td><td>Authenticates API-key billing instead of a Claude subscription</td></tr>
+            <tr><td>ANTHROPIC_MODEL</td><td>Sets the default model, the same effect as the <code>model</code> setting</td></tr>
+            <tr><td>ANTHROPIC_BASE_URL</td><td>Points requests at a gateway or proxy instead of the public API</td></tr>
+            <tr><td>API_TIMEOUT_MS</td><td>Timeout for API requests, in milliseconds. Raise it on slow networks</td></tr>
+            <tr><td>BASH_DEFAULT_TIMEOUT_MS</td><td>Default timeout for a Bash command before Claude Code kills it</td></tr>
+            <tr><td>BASH_MAX_TIMEOUT_MS</td><td>The ceiling a session can request when overriding the default timeout</td></tr>
+            <tr><td>MCP_TIMEOUT</td><td>How long Claude Code waits for MCP servers to connect at startup</td></tr>
+            <tr><td>CLAUDE_CONFIG_DIR</td><td>Moves every <code>~/.claude</code> path in this reference to a custom directory</td></tr>
+            <tr><td>CLAUDE_CODE_DISABLE_BACKGROUND_TASKS</td><td>Turns off all background Bash task functionality</td></tr>
+            <tr><td>CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC</td><td>Cuts feature-flag and telemetry calls, useful in CI</td></tr>
+            <tr><td>DISABLE_TELEMETRY / DO_NOT_TRACK</td><td>Opts the installation out of anonymous usage telemetry</td></tr>
+            <tr><td>HTTP_PROXY / HTTPS_PROXY / NO_PROXY</td><td>Routes outbound requests through a corporate proxy</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="perm-syntax.html"><span class="dir">&larr; Previous</span>Permission rules</a><a href="hooks.html" style="text-align:right"><span class="dir">Next &rarr;</span>Hook events</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

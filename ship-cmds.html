@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Before you ship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html" class="active">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="ship-cmds">
+      <div class="section-head"><span class="section-num">10</span><h2>Before you ship</h2></div>
+      <p class="section-sub">Check the diff and catch problems before a pull request goes out.</p>
+      <div class="term">
+        <div class="term-body cmdlist">
+          <div class="cmdrow"><div class="cmd">/diff</div><div class="desc">Opens an interactive viewer for uncommitted changes and per-turn diffs</div></div>
+          <div class="cmdrow"><div class="cmd">/code-review <span class="arg">[level]</span></div><div class="desc">Reviews the current diff or a PR number for bugs and cleanups. Add <code>--fix</code> to apply findings. <span class="alias">/review</span> <span class="tag skill">skill</span></div></div>
+          <div class="cmdrow"><div class="cmd">/code-review ultra</div><div class="desc">Runs a deep multi-agent review in the cloud</div></div>
+          <div class="cmdrow"><div class="cmd">/ultrareview <span class="arg">[pr#|branch]</span></div><div class="desc">Runs the same cloud review fleet directly, against your branch or a GitHub PR number</div></div>
+          <div class="cmdrow"><div class="cmd">/simplify <span class="arg">[path]</span></div><div class="desc">Cleanup-only pass: reviews changed code for reuse, simplification, and efficiency, then applies fixes. Bug-hunting stays with <code>/code-review</code></div></div>
+          <div class="cmdrow"><div class="cmd">/security-review</div><div class="desc">Checks your branch's diff for security vulnerabilities</div></div>
+          <div class="cmdrow"><div class="cmd">/run</div><div class="desc">Launches and drives your app so you can see a change working. <span class="tag skill">skill</span></div></div>
+          <div class="cmdrow"><div class="cmd">/verify</div><div class="desc">Builds and runs the project to confirm a change actually works. <span class="tag skill">skill</span></div></div>
+          <div class="cmdrow"><div class="cmd">/run-skill-generator</div><div class="desc">Teaches <code>/run</code> and <code>/verify</code> how to launch your project from a clean environment. <span class="tag skill">skill</span></div></div>
+          <div class="cmdrow"><div class="cmd">/autofix-pr <span class="arg">[prompt]</span></div><div class="desc">Spawns a cloud session that watches your PR and pushes fixes when checks fail</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="parallel-cmds.html"><span class="dir">&larr; Previous</span>Parallel work</a><a href="session-cmds.html" style="text-align:right"><span class="dir">Next &rarr;</span>Between sessions</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

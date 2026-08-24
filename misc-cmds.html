@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Extras</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html" class="active">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="misc-cmds">
+      <div class="section-head"><span class="section-num">13</span><h2>Extras</h2></div>
+      <p class="section-sub">Smaller commands you will use less often, but worth knowing exist.</p>
+      <div class="grid">
+        <div class="card"><h4>/claude-api <span style="color:var(--text-faint)">[migrate|upgrade]</span></h4><p>Loads Claude API reference material and updates code to a newer SDK version. <span class="tag skill">skill</span></p></div>
+        <div class="card"><h4>/design-sync <span style="color:var(--text-faint)">[hint]</span></h4><p>Uploads your React design system so Claude Design can build with your real components.</p></div>
+        <div class="card"><h4>/scroll-speed</h4><p>Adjusts mouse wheel scroll speed in fullscreen rendering, with a live preview.</p></div>
+        <div class="card"><h4>/privacy-settings</h4><p>Views and updates your privacy settings. Pro and Max plans only.</p></div>
+        <div class="card"><h4>/passes</h4><p>Shares a free week of Claude Code with friends, when your account is eligible.</p></div>
+        <div class="card"><h4>/radio</h4><p>Opens Claude FM, a lo-fi radio stream, in your browser.</p></div>
+        <div class="card"><h4>/reload-plugins <span style="color:var(--text-faint)">[--force]</span></h4><p>Reloads active plugins to apply pending changes without restarting.</p></div>
+        <div class="card"><h4>/reload-skills</h4><p>Re-scans skill and command directories so new ones load without restarting.</p></div>
+        <div class="card"><h4>/artifacts</h4><p>Lists artifacts you own or that are shared with you, then opens or attaches one.</p></div>
+        <div class="card"><h4>/heapdump</h4><p>Writes a memory snapshot for diagnosing high memory use. Hidden from the menu, type it in full.</p></div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="utility-cmds.html"><span class="dir">&larr; Previous</span>Utility &amp; account</a><a href="cli-commands.html" style="text-align:right"><span class="dir">Next &rarr;</span>Launch commands</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

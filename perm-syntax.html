@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Permission rules</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html" class="active">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="perm-syntax">
+      <div class="section-head"><span class="section-num">18</span><h2>Permission rules &amp; key settings</h2></div>
+      <p class="section-sub">What goes inside <code>permissions.allow</code>, <code>ask</code>, and <code>deny</code> in <code>settings.json</code>.</p>
+
+      <div class="grid">
+        <div class="card"><h4>Bash(git commit *)</h4><p>Allows git commits with any message, still asks before other Bash commands.</p></div>
+        <div class="card"><h4>Bash(rm *)</h4><p>Placed under <b>deny</b>, blocks destructive deletes even in auto or accept-edits mode.</p></div>
+        <div class="card"><h4>Edit(/docs/**)</h4><p>Restricts file edits to a folder and everything nested inside it.</p></div>
+        <div class="card"><h4>Read</h4><p>A bare tool name matches every use of that tool, no pattern needed.</p></div>
+        <div class="card"><h4>mcp__*</h4><p>Matches every tool from every connected MCP server in one rule.</p></div>
+        <div class="card"><h4>WebFetch(domain:example.com)</h4><p>Scopes a tool to one domain instead of allowing it everywhere.</p></div>
+      </div>
+
+      <div class="term" style="margin-top:14px;">
+        <div class="term-body">
+          <table class="keytable">
+            <tr><th>Setting key</th><th>Controls</th></tr>
+            <tr><td>permissions.defaultMode</td><td>Which permission mode a new session starts in</td></tr>
+            <tr><td>model</td><td>The default model for new sessions</td></tr>
+            <tr><td>hooks</td><td>Commands that run automatically on lifecycle events</td></tr>
+            <tr><td>env</td><td>Environment variables applied at Claude Code startup</td></tr>
+            <tr><td>outputStyle</td><td>The persistent voice and format Claude responds in</td></tr>
+            <tr><td>enabledPlugins</td><td>Which installed plugins are active</td></tr>
+            <tr><td>alwaysThinkingEnabled</td><td>Whether extended thinking runs on every response</td></tr>
+            <tr><td>autoCompactEnabled</td><td>Whether the context window compacts itself automatically</td></tr>
+            <tr><td>statusLine</td><td>The command that renders your custom status line</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="config-map.html"><span class="dir">&larr; Previous</span>Where config lives</a><a href="env-vars.html" style="text-align:right"><span class="dir">Next &rarr;</span>Environment variables</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

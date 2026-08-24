@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Text editing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html" class="active">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="editing">
+      <div class="section-head"><span class="section-num">03</span><h2>Text editing</h2></div>
+      <p class="section-sub">Readline-style editing inside the prompt box.</p>
+
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-dot" style="background:#ff5f57"></span>
+          <span class="term-dot" style="background:#febc2e"></span>
+          <span class="term-dot" style="background:#28c840"></span>
+          <span class="title">keyboard — editing</span>
+        </div>
+        <div class="term-body">
+          <table class="keytable">
+            <tr><th>Key</th><th>Action</th></tr>
+            <tr><td><span class="kbd">Ctrl+A</span></td><td>Jump to the start of the current line</td></tr>
+            <tr><td><span class="kbd">Ctrl+E</span></td><td>Jump to the end of the current line</td></tr>
+            <tr><td><span class="kbd">Ctrl+K</span></td><td>Delete to the end of the line</td></tr>
+            <tr><td><span class="kbd">Ctrl+U</span></td><td>Delete from the cursor to the start of the line</td></tr>
+            <tr><td><span class="kbd">Ctrl+W</span></td><td>Delete the previous word</td></tr>
+            <tr><td><span class="kbd">Ctrl+Y</span></td><td>Paste text you deleted with Ctrl+K, Ctrl+U, or Ctrl+W</td></tr>
+            <tr><td><span class="kbd">Alt+Y</span></td><td>Cycle through earlier deleted text, right after pasting with Ctrl+Y</td></tr>
+            <tr><td><span class="kbd">Alt+B</span> / <span class="kbd">Alt+F</span></td><td>Move the cursor back or forward one word</td></tr>
+            <tr><td><span class="kbd">Alt+D</span></td><td>Delete the next word</td></tr>
+            <tr><td><span class="kbd">Ctrl+_</span></td><td>Undo the last input edit</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="pagenav"><a href="general.html"><span class="dir">&larr; Previous</span>General controls</a><a href="quick-triggers.html" style="text-align:right"><span class="dir">Next &rarr;</span>Quick triggers</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Reference — Vim mode</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <nav class="nav">
+    <div class="nav-brand"><span class="nav-dot"></span> claude-code / reference</div>
+
+    <h3>Start here</h3>
+    <a href="index.html">Quickstart commands</a>
+    <a href="modes.html">Permission modes</a>
+
+    <h3>Keyboard</h3>
+    <a href="general.html">General controls</a>
+    <a href="editing.html">Text editing</a>
+    <a href="quick-triggers.html">Quick triggers</a>
+    <a href="multiline.html">Multiline input</a>
+    <a href="vim.html" class="active">Vim mode</a>
+
+    <h3>Slash commands</h3>
+    <a href="setup-cmds.html">Project setup</a>
+    <a href="work-cmds.html">During a task</a>
+    <a href="parallel-cmds.html">Parallel work</a>
+    <a href="ship-cmds.html">Before you ship</a>
+    <a href="session-cmds.html">Between sessions</a>
+    <a href="utility-cmds.html">Utility &amp; account</a>
+    <a href="misc-cmds.html">Extras</a>
+
+    <h3>Terminal (CLI)</h3>
+    <a href="cli-commands.html">Launch commands</a>
+    <a href="cli-flags.html">Flags</a>
+
+    <h3>Prompting</h3>
+    <a href="recipes.html">Prompt recipes</a>
+
+    <h3>Configuration</h3>
+    <a href="config-map.html">Where config lives</a>
+    <a href="perm-syntax.html">Permission rules</a>
+    <a href="env-vars.html">Environment variables</a>
+    <a href="hooks.html">Hook events</a>
+    <a href="mcp.html">MCP setup</a>
+
+    <h3>When it breaks</h3>
+    <a href="troubleshoot.html">Quick fixes</a>
+
+    <h3>Cheat codes</h3>
+    <a href="tricks.html">Power-user tricks</a>
+  </nav>
+
+  <main>
+    
+    <section id="vim">
+      <div class="section-head"><span class="section-num">06</span><h2>Vim mode</h2></div>
+      <p class="section-sub">Turn on with <code>/config</code> → Editor mode. Covers the motions and edits you use most.</p>
+
+      <div class="vimgrid">
+        <div class="card">
+          <h4>Mode switching</h4>
+          <table>
+            <tr><td>Esc</td><td>Enter NORMAL mode</td></tr>
+            <tr><td>i / I</td><td>Insert before cursor / at line start</td></tr>
+            <tr><td>a / A</td><td>Insert after cursor / at line end</td></tr>
+            <tr><td>o / O</td><td>Open a new line below / above</td></tr>
+            <tr><td>v / V</td><td>Start character or line visual selection</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h4>Navigation (NORMAL)</h4>
+          <table>
+            <tr><td>h j k l</td><td>Left, down, up, right</td></tr>
+            <tr><td>w / b / e</td><td>Next word / previous word / end of word</td></tr>
+            <tr><td>0 / $ / ^</td><td>Start of line / end of line / first non-blank</td></tr>
+            <tr><td>gg / G</td><td>Start of input / end of input</td></tr>
+            <tr><td>f{c} / F{c}</td><td>Jump to next / previous character</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h4>Editing (NORMAL)</h4>
+          <table>
+            <tr><td>x</td><td>Delete a character</td></tr>
+            <tr><td>dd / D</td><td>Delete line / delete to end of line</td></tr>
+            <tr><td>cc / C</td><td>Change line / change to end of line</td></tr>
+            <tr><td>yy / p / P</td><td>Yank line / paste after / paste before</td></tr>
+            <tr><td>u / .</td><td>Undo / repeat last change</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h4>Text objects</h4>
+          <table>
+            <tr><td>iw / aw</td><td>Inner word / around word</td></tr>
+            <tr><td>i" / a"</td><td>Inner / around double quotes</td></tr>
+            <tr><td>i( / a(</td><td>Inner / around parentheses</td></tr>
+            <tr><td>i{ / a{</td><td>Inner / around braces</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="callout"><b>Combo.</b> Pair an operator with a text object: <code>di"</code> deletes inside quotes, <code>ca(</code> changes everything inside parentheses.</div>
+    </section>
+
+    <div class="pagenav"><a href="multiline.html"><span class="dir">&larr; Previous</span>Multiline input</a><a href="setup-cmds.html" style="text-align:right"><span class="dir">Next &rarr;</span>Project setup</a></div>
+
+    <footer>
+      claude-code / quick reference — compiled from the official Claude Code documentation at code.claude.com/docs. Shortcuts and command availability vary by platform, terminal, plan, and Claude Code version.
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>
