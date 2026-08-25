@@ -76,11 +76,62 @@
       </div>
     </div>
 
-    <section id="new-commands">
+    <section id="new-commands" class="has-items">
       <div class="section-head"><span class="section-num">NEW</span><h2>Recently added</h2></div>
       <p class="section-sub">Populated automatically by <code>refresh.ps1</code> when it finds something in the docs that isn't in this cheat sheet yet.</p>
       <div class="term">
-        <div class="term-body cmdlist" id="new-commands-list"></div>
+        <div class="term-body cmdlist" id="new-commands-list">
+          <div class="cmdrow"><div class="cmd">/chrome</div><div class="desc">Configures Claude in Chrome browser integration settings <span class="found">— found on 2026-08-25, added to utility-cmds.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">/rate-limit-options</div><div class="desc">Shows ways to keep working when a usage limit blocks a request <span class="found">— found on 2026-08-25, added to utility-cmds.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">/design-login</div><div class="desc">Authorizes design-system access for /design-sync <span class="found">— found on 2026-08-25, added to misc-cmds.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">claude gateway</div><div class="desc">Starts the self-hosted Claude apps gateway server <span class="found">— found on 2026-08-25, added to cli-commands.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">claude auto-mode &lt;defaults|config|reset&gt;</div><div class="desc">Prints or resets the built-in auto mode classifier configuration <span class="found">— found on 2026-08-25, added to cli-commands.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">claude remote-control</div><div class="desc">Starts a Remote Control server for this machine <span class="found">— found on 2026-08-25, added to cli-commands.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">claude self-hosted-runner &lt;setup|doctor|orchestrator&gt;</div><div class="desc">Registers this machine to host Claude Code cloud sessions <span class="found">— found on 2026-08-25, added to cli-commands.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">claude daemon stop</div><div class="desc">Stops the background-session supervisor process <span class="found">— found on 2026-08-25, added to cli-commands.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--advisor &lt;model&gt;</div><div class="desc">Enables a server-side advisor tool <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--append-subagent-system-prompt</div><div class="desc">Appends text to subagent system prompts <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--autocompact &lt;auto|tokens&gt;</div><div class="desc">Sets the auto-compact window for this session <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--ax-screen-reader</div><div class="desc">Renders screen-reader friendly output <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--betas</div><div class="desc">Sends beta headers with API requests <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--channels</div><div class="desc">Chooses which MCP servers to listen to for notifications <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--cloud</div><div class="desc">Creates or targets a web session on claude.ai <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--dangerously-load-development-channels</div><div class="desc">Enables development channels <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--debug-file &lt;path&gt;</div><div class="desc">Writes debug logs to a specific file <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--environment &lt;environment-id&gt;</div><div class="desc">Creates the session on a self-hosted environment <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--exclude-dynamic-system-prompt-sections</div><div class="desc">Moves per-machine prompt sections into the first message instead <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--forward-subagent-text</div><div class="desc">Emits subagent text in the output stream <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--from-pr</div><div class="desc">Filters sessions linked to a pull request <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--include-hook-events</div><div class="desc">Includes hook lifecycle events in the output stream <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--include-partial-messages</div><div class="desc">Includes partial streaming events in the output <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--init</div><div class="desc">Runs Setup hooks with the init matcher <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--init-only</div><div class="desc">Runs Setup/SessionStart hooks, then exits <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--maintenance</div><div class="desc">Runs Setup hooks with the maintenance matcher <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--no-session-persistence</div><div class="desc">Disables session persistence <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--permission-prompt-tool</div><div class="desc">Names an MCP tool that handles permission prompts <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--plugin-url</div><div class="desc">Fetches a plugin from a URL for this session <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--prompt-suggestions</div><div class="desc">Emits predicted next user prompts <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--ref &lt;branch&gt;</div><div class="desc">Bases the session checkout on a named ref <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--remote-control, --rc</div><div class="desc">Enables Remote Control for this session <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--remote-control-session-name-prefix &lt;prefix&gt;</div><div class="desc">Sets a prefix for auto-generated Remote Control session names <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--replay-user-messages</div><div class="desc">Re-emits user messages for acknowledgment <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--teammate-mode</div><div class="desc">Sets the agent team display mode <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">--yes, -y</div><div class="desc">Skips confirmation prompts <span class="found">— found on 2026-08-25, added to cli-flags.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">Setup</div><div class="desc">Fires on <code>--init-only</code>, or <code>--init</code>/<code>--maintenance</code> in print mode <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">UserPromptExpansion</div><div class="desc">Fires when a typed command expands into a prompt, before Claude sees it <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">PermissionDenied</div><div class="desc">Fires when auto mode denies a tool call <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">PostToolUseFailure</div><div class="desc">Fires after a tool call fails <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">PostToolBatch</div><div class="desc">Fires after a full batch of parallel tool calls resolves <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">MessageDisplay</div><div class="desc">Fires while assistant message text is displayed <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">TaskCreated / TaskCompleted</div><div class="desc">Fire when a task is created or marked completed <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">StopFailure</div><div class="desc">Fires when the turn ends due to an API error <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">TeammateIdle</div><div class="desc">Fires when an agent team teammate is about to go idle <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">InstructionsLoaded</div><div class="desc">Fires when a CLAUDE.md or rules file is loaded <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">ConfigChange</div><div class="desc">Fires when a configuration file changes mid-session <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">CwdChanged</div><div class="desc">Fires when the working directory changes <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">DirectoryAdded</div><div class="desc">Fires when a working directory is added mid-session <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+          <div class="cmdrow"><div class="cmd">Elicitation / ElicitationResult</div><div class="desc">Fire when an MCP server requests user input, and after the user responds <span class="found">— found on 2026-08-25, added to hooks.html</span></div></div>
+        </div>
       </div>
     </section>
 

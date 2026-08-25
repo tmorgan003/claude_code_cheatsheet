@@ -83,6 +83,11 @@
           <div class="cmdrow"><div class="cmd">claude ultrareview <span class="arg">[target]</span></div><div class="desc">Runs a deep review non-interactively and exits 0 on success</div></div>
           <div class="cmdrow"><div class="cmd">claude project purge <span class="arg">[path]</span></div><div class="desc">Deletes all local state for a project: transcripts, logs, history</div></div>
           <div class="cmdrow"><div class="cmd">claude daemon status</div><div class="desc">Prints the background-session supervisor's state for diagnostics</div></div>
+          <div class="cmdrow"><div class="cmd">claude daemon stop <span class="badge-new">NEW</span></div><div class="desc">Stops the background-session supervisor process</div></div>
+          <div class="cmdrow"><div class="cmd">claude gateway <span class="badge-new">NEW</span></div><div class="desc">Starts the self-hosted Claude apps gateway server for SSO and policy, requires <code>--config</code></div></div>
+          <div class="cmdrow"><div class="cmd">claude auto-mode <span class="arg">&lt;defaults|config|reset&gt;</span> <span class="badge-new">NEW</span></div><div class="desc">Prints or resets the built-in auto mode classifier configuration</div></div>
+          <div class="cmdrow"><div class="cmd">claude remote-control <span class="badge-new">NEW</span></div><div class="desc">Starts a Remote Control server to drive this machine from claude.ai or the Claude app</div></div>
+          <div class="cmdrow"><div class="cmd">claude self-hosted-runner <span class="arg">&lt;setup|doctor|orchestrator&gt;</span> <span class="badge-new">NEW</span></div><div class="desc">Registers this machine to host Claude Code cloud sessions on your own infrastructure</div></div>
         </div>
       </div>
     </section>

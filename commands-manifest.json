@@ -1,5 +1,5 @@
 {
-  "last_checked": null,
+  "last_checked": "2026-08-25",
   "source": "code.claude.com/docs",
   "known_items": [
     {
@@ -1081,6 +1081,356 @@
       "name": "WorktreeCreate / WorktreeRemove",
       "page": "hooks.html",
       "section": "hooks"
+    },
+    {
+      "type": "command",
+      "name": "/chrome",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "command",
+      "name": "/rate-limit-options",
+      "page": "utility-cmds.html",
+      "section": "utility-cmds",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "command",
+      "name": "/design-login",
+      "page": "misc-cmds.html",
+      "section": "misc-cmds",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "command",
+      "name": "claude gateway",
+      "page": "cli-commands.html",
+      "section": "cli-commands",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "command",
+      "name": "claude auto-mode <defaults|config|reset>",
+      "page": "cli-commands.html",
+      "section": "cli-commands",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "command",
+      "name": "claude remote-control",
+      "page": "cli-commands.html",
+      "section": "cli-commands",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "command",
+      "name": "claude self-hosted-runner <setup|doctor|orchestrator>",
+      "page": "cli-commands.html",
+      "section": "cli-commands",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "command",
+      "name": "claude daemon stop",
+      "page": "cli-commands.html",
+      "section": "cli-commands",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--advisor <model>",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--append-subagent-system-prompt",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--autocompact <auto|tokens>",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--ax-screen-reader",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--betas",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--channels",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--cloud",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--dangerously-load-development-channels",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--debug-file <path>",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--environment <environment-id>",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--exclude-dynamic-system-prompt-sections",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--forward-subagent-text",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--from-pr",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--include-hook-events",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--include-partial-messages",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--init",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--init-only",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--maintenance",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--no-session-persistence",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--permission-prompt-tool",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--plugin-url",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--prompt-suggestions",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--ref <branch>",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--remote-control, --rc",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--remote-control-session-name-prefix <prefix>",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--replay-user-messages",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--teammate-mode",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "flag",
+      "name": "--yes, -y",
+      "page": "cli-flags.html",
+      "section": "cli-flags",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "Setup",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "UserPromptExpansion",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "PermissionDenied",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "PostToolUseFailure",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "PostToolBatch",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "MessageDisplay",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "TaskCreated / TaskCompleted",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "StopFailure",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "TeammateIdle",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "InstructionsLoaded",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "ConfigChange",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "CwdChanged",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "DirectoryAdded",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
+    },
+    {
+      "type": "entry",
+      "name": "Elicitation / ElicitationResult",
+      "page": "hooks.html",
+      "section": "hooks",
+      "date_added": "2026-08-25"
     }
   ]
 }

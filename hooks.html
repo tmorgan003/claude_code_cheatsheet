@@ -76,6 +76,20 @@
         <div class="card"><h4>FileChanged</h4><p>Fires when a watched file changes outside the session.</p></div>
         <div class="card"><h4>SessionEnd</h4><p>Fires once when the session closes, for cleanup or logging.</p></div>
         <div class="card"><h4>WorktreeCreate / WorktreeRemove</h4><p>Fire when a git worktree is created or torn down.</p></div>
+        <div class="card"><h4>Setup <span class="badge-new">NEW</span></h4><p>Fires when Claude Code starts with <code>--init-only</code>, or with <code>--init</code>/<code>--maintenance</code> in print mode.</p></div>
+        <div class="card"><h4>UserPromptExpansion <span class="badge-new">NEW</span></h4><p>Fires when a user-typed command expands into a prompt, before it reaches Claude.</p></div>
+        <div class="card"><h4>PermissionDenied <span class="badge-new">NEW</span></h4><p>Fires when auto mode denies a tool call.</p></div>
+        <div class="card"><h4>PostToolUseFailure <span class="badge-new">NEW</span></h4><p>Fires after a tool call fails.</p></div>
+        <div class="card"><h4>PostToolBatch <span class="badge-new">NEW</span></h4><p>Fires after a full batch of parallel tool calls resolves.</p></div>
+        <div class="card"><h4>MessageDisplay <span class="badge-new">NEW</span></h4><p>Fires while assistant message text is displayed.</p></div>
+        <div class="card"><h4>TaskCreated / TaskCompleted <span class="badge-new">NEW</span></h4><p>Fire when a task is created or marked completed via the task tools.</p></div>
+        <div class="card"><h4>StopFailure <span class="badge-new">NEW</span></h4><p>Fires when the turn ends due to an API error.</p></div>
+        <div class="card"><h4>TeammateIdle <span class="badge-new">NEW</span></h4><p>Fires when an agent team teammate is about to go idle.</p></div>
+        <div class="card"><h4>InstructionsLoaded <span class="badge-new">NEW</span></h4><p>Fires when a CLAUDE.md or <code>.claude/rules/*.md</code> file is loaded.</p></div>
+        <div class="card"><h4>ConfigChange <span class="badge-new">NEW</span></h4><p>Fires when a configuration file changes during a session.</p></div>
+        <div class="card"><h4>CwdChanged <span class="badge-new">NEW</span></h4><p>Fires when the working directory changes.</p></div>
+        <div class="card"><h4>DirectoryAdded <span class="badge-new">NEW</span></h4><p>Fires when a working directory is added mid-session.</p></div>
+        <div class="card"><h4>Elicitation / ElicitationResult <span class="badge-new">NEW</span></h4><p>Fire when an MCP server requests user input during a tool call, and after the user responds.</p></div>
       </div>
       <div class="callout"><b>Try it.</b> Run <span class="kbd">/hooks</span> to see what is already configured, or ask Claude to set one up: "add a hook that runs the formatter after every file edit."</div>
     </section>
